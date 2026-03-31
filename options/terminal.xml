@@ -1,0 +1,11 @@
+<application>
+  <component name="BlockTerminalUsage">
+    <option name="blockTerminalUsedLastVersion" value="242.23726.103" />
+    <shellToExecutedCommandsNumber>
+      <entry key="powershell" value="748" />
+    </shellToExecutedCommandsNumber>
+  </component>
+  <component name="TerminalOptionsProvider">
+    <option name="useOptionAsMetaKey" value="true" />
+  </component>
+</application>

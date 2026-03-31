@@ -1,0 +1,14 @@
+<application>
+  <component name="GitLabAccounts">{
+  &quot;accounts&quot;: [
+    {
+      &quot;id&quot;: &quot;57ae86be-2eb5-4a16-86a4-0c8d5b258455&quot;,
+      &quot;name&quot;: &quot;basit.aliahmad&quot;,
+      &quot;server&quot;: {
+        &quot;uri&quot;: &quot;https://gitlab.neos.lighting&quot;
+      }
+    }
+  ]
+}</component>
+  <component name="GitLabSettings"><![CDATA[{}]]></component>
+</application>

@@ -1,0 +1,19 @@
+<application>
+  <component name="FindSettings">
+    <option name="customScope" value="Project Files" />
+    <option name="defaultScopeName" value="Project Files" />
+    <option name="SEARCH_SCOPE" value="Project Files" />
+    <mask>*.jsp</mask>
+    <mask>*.java</mask>
+    <mask>*.sql</mask>
+    <mask>*Panel.java</mask>
+    <mask>**.properties</mask>
+    <mask>*Controller.java</mask>
+    <mask>*.css</mask>
+    <mask>pom.xml</mask>
+    <mask />
+    <mask>*.html</mask>
+    <mask>*.xml</mask>
+    <mask>*.properties</mask>
+  </component>
+</application>

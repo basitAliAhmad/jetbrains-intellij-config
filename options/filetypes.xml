@@ -1,0 +1,17 @@
+<application>
+  <component name="FileTypeManager" version="19">
+    <extensionMap>
+      <mapping ext="p12" type="PLAIN_TEXT" />
+      <mapping ext="ttf" type="PLAIN_TEXT" />
+      <removed_mapping ext="apk" approved="true" type="ARCHIVE" />
+      <removed_mapping ext="jsb2" approved="true" type="JSON" />
+      <removed_mapping ext="jsb3" approved="true" type="JSON" />
+      <removed_mapping ext="psd" approved="true" type="Image" />
+      <removed_mapping ext="ttf" approved="true" type="Font" />
+      <removed_mapping pattern=".babelrc" approved="true" type="JSON" />
+      <removed_mapping pattern=".eslintrc" approved="true" type="JSON" />
+      <removed_mapping pattern=".ws-context" approved="true" type="JSON" />
+      <removed_mapping pattern="jest.config" approved="true" type="JSON" />
+    </extensionMap>
+  </component>
+</application>

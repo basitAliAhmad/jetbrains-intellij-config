@@ -1,0 +1,6 @@
+<templateSet group="user">
+  <template name="optwrap" value="Optional&lt;$TYPE$&gt; $VAR$Optional = Optional.ofNullable($VAR$);&#10;" description="" toReformat="false" toShortenFQNames="true">
+    <variable name="TYPE" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="VAR" expression="" defaultValue="" alwaysStopAt="true" />
+  </template>
+</templateSet>

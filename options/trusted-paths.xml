@@ -1,0 +1,83 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="C:\CodeBase\Calculator" value="true" />
+        <entry key="C:\CodeBase\Kotlin_Onboarding__Introduction" value="true" />
+        <entry key="C:\CodeBase\Neos_Lighting\code" value="true" />
+        <entry key="C:\CodeBase\Neos_Lighting\neos" value="true" />
+        <entry key="C:\CodeBase\apache\commons-collections" value="true" />
+        <entry key="C:\CodeBase\apache\commons-lang" value="true" />
+        <entry key="C:\CodeBase\apache\commons-math" value="true" />
+        <entry key="C:\CodeBase\apache\commons-primitives" value="true" />
+        <entry key="C:\CodeBase\apache\maven" value="true" />
+        <entry key="C:\CodeBase\apache\ofbiz-framework" value="true" />
+        <entry key="C:\CodeBase\apache\tk-code" value="true" />
+        <entry key="C:\CodeBase\code" value="true" />
+        <entry key="C:\CodeBase\code-pilot" value="true" />
+        <entry key="C:\CodeBase\eGov\beneficiary-service" value="true" />
+        <entry key="C:\CodeBase\eGov\citizen-service" value="true" />
+        <entry key="C:\CodeBase\eGov\idam-service" value="true" />
+        <entry key="C:\CodeBase\eGov\public-workers-service" value="true" />
+        <entry key="C:\CodeBase\eGov\registry-office-service" value="true" />
+        <entry key="C:\CodeBase\eGov\sm-workflow-service" value="true" />
+        <entry key="C:\CodeBase\ecom-product-service" value="true" />
+        <entry key="C:\CodeBase\enigma" value="true" />
+        <entry key="C:\CodeBase\enigma-2.0" value="true" />
+        <entry key="C:\CodeBase\fernflower" value="true" />
+        <entry key="C:\CodeBase\guava" value="true" />
+        <entry key="C:\CodeBase\j-number" value="true" />
+        <entry key="C:\CodeBase\jOOL" value="true" />
+        <entry key="C:\CodeBase\jOOL\jOOL" value="true" />
+        <entry key="C:\CodeBase\jOOL\jOOL-java-8" value="true" />
+        <entry key="C:\CodeBase\java-math-library" value="true" />
+        <entry key="C:\CodeBase\javatuples" value="true" />
+        <entry key="C:\CodeBase\kt-learn" value="true" />
+        <entry key="C:\CodeBase\lombok" value="true" />
+        <entry key="C:\CodeBase\lombok\doc" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\gradle\files\classpath" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-11\classpath" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-17\classpath" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-17\modules" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-21\classpath" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-21\modules" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-23\classpath" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-23\modules" value="true" />
+        <entry key="C:\CodeBase\lombok\docker\maven\files\jdk-8\classpath" value="true" />
+        <entry key="C:\CodeBase\neos" value="true" />
+        <entry key="C:\CodeBase\sm-workflow-service" value="true" />
+        <entry key="C:\CodeBase\sudoku-solver" value="true" />
+        <entry key="C:\CodeBase\tradukisto" value="true" />
+        <entry key="C:\CodeBase\untitled" value="true" />
+        <entry key="C:\Users\User\Documents\thumbnail-generator" value="true" />
+        <entry key="C:\Users\User\Documents\thumbnail-test" value="true" />
+        <entry key="C:\Users\User\Documents\vide-generator" value="true" />
+        <entry key="C:\Users\User\Downloads\demoApp" value="true" />
+        <entry key="C:\Users\User\Downloads\playground" value="true" />
+        <entry key="C:\Users\User\Exercism\java\hello-world" value="true" />
+        <entry key="C:\Users\User\Exercism\java\lasagna" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\beneficiary-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\citizens-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\documents-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\events-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\idam-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\local-env-setup" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\notification-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\public-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\public-workers-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\registry-office-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\sm-workflow-service" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\uncc-security-resource-server" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\uncc-springboot-initializr" value="true" />
+        <entry key="C:\Users\User\OneDrive\Documents\UNCC codes\uncc-starter-events-client" value="true" />
+      </map>
+    </option>
+  </component>
+  <component name="Trusted.Paths.Settings">
+    <option name="TRUSTED_PATHS">
+      <list>
+        <option value="C:\CodeBase" />
+      </list>
+    </option>
+  </component>
+</application>

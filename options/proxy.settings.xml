@@ -1,0 +1,6 @@
+<application>
+  <component name="HttpConfigurable">
+    <option name="PROXY_HOST" value="localhost" />
+    <option name="PROXY_EXCEPTIONS" value="*.github.com *.jetbrains.com gitlab.neos.lighting *.spring.io *.mvnrepository.com *.neos.lighting" />
+  </component>
+</application>
